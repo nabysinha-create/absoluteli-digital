@@ -14,7 +14,7 @@ export const NAV_LINKS = [
 // with real details before launch; do not treat them as real contact info.
 export const SITE_CONFIG = {
   brandName: SITE_NAME,
-  domain: "https://absolutelidigital.com",
+  domain: "https://www.absolutelidigital.com",
   email: "connect@absolutelidigital.com",
   phoneNumber: "+971562893969",
   phoneDisplay: "+971 56 289 3969",

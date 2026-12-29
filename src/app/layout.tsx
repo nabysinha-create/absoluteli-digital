@@ -18,7 +18,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://absolutelidigital.com"),
+  metadataBase: new URL("https://www.absolutelidigital.com"),
   title: {
     default: "Absoluteli Digital — AI Creative & Digital Growth Studio",
     template: "%s | Absoluteli Digital",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     title: "Absoluteli Digital — AI Creative & Digital Growth Studio",
     description:
       "We turn products & spaces into campaigns people want to watch. Creative production, social content and digital growth for visually driven brands.",
-    url: "https://absolutelidigital.com",
+    url: "https://www.absolutelidigital.com",
     siteName: "Absoluteli Digital",
     type: "website",
     images: [
