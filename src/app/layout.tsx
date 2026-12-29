@@ -41,10 +41,12 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/og/og-image.jpg",
+        // Brand wordmark on espresso background — the link-preview image
+        // shown by WhatsApp, LinkedIn, iMessage, etc.
+        url: "/images/og/og-logo.jpg",
         width: 1200,
         height: 630,
-        alt: "Absoluteli Digital — Creative & Digital Growth Studio",
+        alt: "Absoluteli Digital logo",
       },
     ],
   },
@@ -52,7 +54,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Absoluteli Digital — AI Creative & Digital Growth Studio",
     description: "We turn products & spaces into campaigns people want to watch.",
-    images: ["/images/og/og-image.jpg"],
+    images: ["/images/og/og-logo.jpg"],
   },
 };
 
